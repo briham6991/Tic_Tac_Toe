@@ -1,0 +1,3 @@
+
+class PlayerException(Exception):
+    pass
