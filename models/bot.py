@@ -4,15 +4,16 @@ from bot_level import BotDifficulty
 
 class Bot(Player):
     def __init__(self, name, symbol):
-        super().__init__(name, symbol) # so that we can reuse the code of parent class
-        self._player_type = PlayerType.BOT
-        self.__difficulty_level = BotDifficulty.MEDIUM  # Additional attribute specific to Bot players
-        #NOTE: I have not used string in difficulty level to avoid typo issues
+        super().__init__(name, symbol, player_type=PlayerType.BOT)
+        self.__difficulty_level = BotDifficulty.EASY  
+
+    #NOTE: Other getter methods will be inherited from Player class    
 
     @property
     def difficulty_level(self):
         return self.__difficulty_level
     
-    @difficulty_level.setter
-    def difficulty_level(self, difficulty_level):
-        self.__difficulty_level = difficulty_level
+    """Setters not required as these would be set only at the time of creation of bot player"""
+    # @difficulty_level.setter 
+    # def difficulty_level(self, difficulty_level):
+    #     self.__difficulty_level = difficulty_level

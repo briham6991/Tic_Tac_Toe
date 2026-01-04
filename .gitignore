@@ -1,1 +1,8 @@
 TTT_env
+lld_practices.txt
+.vscode/
+models/__pycache__/
+__pycache__/
+strategies/__pycache__/
+strategies/starting_strategy/__pycache__/
+strategies/winning_strategy/__pycache__/

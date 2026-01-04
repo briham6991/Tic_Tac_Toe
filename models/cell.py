@@ -8,4 +8,26 @@ class Cell:
         # NOTE: Check what would be the cell type of this cell in the beginning?
 
 
+    """Made by AI check if required or not"""
+    # def change_cell_state(self, new_state): 
+    #     if not isinstance(new_state, CellState):
+    #         self.__cell_status = new_state
+
+    @property
+    def row(self):
+        return self.__row
+    
+    @property
+    def col(self):
+        return self.__col
+    
+    @property
+    def cell_status(self): 
+        return self.__cell_status
+
+    @cell_status.setter
+    def cell_status(self, cell_state):
+        if not isinstance(cell_state, CellState): #Check when to use isinstance
+            raise ValueError("Invalid cell state provided")
+        self.__cell_status = cell_state 
         

@@ -1,12 +1,18 @@
 class Move:
-    def __init__(self, player, symbol, from_cell, to_cell):
+    def __init__(self, player, to_cell):
         self.__player = player
-        self.__symbol = symbol
-        self.__from_cell = from_cell # Initially this will be None but for other moves this would be not None
-        self.__to_cell = to_cell # when will this be used
+        # self.__symbol = symbol #NOTE: Symbol not required as it will be catered by Player only
+        #NOTE: Only to_cell can also do the work. from_cell would be redundant without this i also move can be created
+        # self.__from_cell = from_cell
+        self.__to_cell = to_cell
+
+    
         # TODO: see would this need current cell as well as attribute?
 
 
+    """If i am using only one move object i will need getters and setters 
+        but if not than i dont need setters """
+    
     @property
     def player(self):   
         return self.__player
